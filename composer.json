@@ -3,7 +3,7 @@
     "description": "Challenge for Linio",
     "type": "library",
     "require-dev": {
-        "phpunit/phpunit": "^7.5"
+        "phpunit/phpunit": "^7.5 || ^12.0"
     },
     "authors": [{
         "name": "Nicolas Lacrampette",
